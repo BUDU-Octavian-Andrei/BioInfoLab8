@@ -1,0 +1,12 @@
+# Reference project cloned from GitHub (has its own .git and Windows binaries)
+Visual-Sequence-Alignment-in-VB6/
+
+# Local tool / editor configuration
+.claude/
+.idea/
+.vscode/
+.mcp.json
+
+# Python
+__pycache__/
+*.pyc
