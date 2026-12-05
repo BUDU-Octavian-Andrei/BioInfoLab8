@@ -1,4 +1,8 @@
-# Lab 7 – Bioinformatics
+### Bioinformatics course
+- **Professor**: [Paul A. Gagniuc](https://github.com/Gagniuc)
+- **Faculty**: [Faculty of Engineering in Foreign Languages ​​(FILS)](https://fils.upb.ro/en/home-english-2/)
+- **University**: [UPB](https://upb.ro/)
+- Student: BUDU Octavian-Andrei
 
 Two terminal applications in Python:
 
@@ -94,9 +98,3 @@ have C+G = k/30, while 29.27 % = 12/41.
 `promoters_sample.fa` – promoters (−499 to +100) of TP53, BRCA1, GAPDH, ACTB, VEGFA, CDKN2A,
 INS, HBB and ALB, taken from the EPD-derived file shipped with
 [PromKappa 3.0](https://github.com/Gagniuc/PromKappa-3.0-Objective-Digital-Stains-in-VB6).
-
-## References
-
-- P. A. Gagniuc. *Algorithms in Bioinformatics: Theory and Implementation*. Wiley, 2021.
-- [Visual Sequence Alignment in VB6](https://github.com/Gagniuc/Visual-Sequence-Alignment-in-VB6)
-- [PromKappa 3.0](https://github.com/Gagniuc/PromKappa-3.0-Objective-Digital-Stains-in-VB6)
